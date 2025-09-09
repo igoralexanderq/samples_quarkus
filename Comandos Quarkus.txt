@@ -1,0 +1,19 @@
+Comandos Quarkus
+
+mvn -U io.quarkus:quarkus-maven-plugin:create \
+    -DprojectGroupId=com.drakium.demo \
+    -DprojectArtifactId=demo001 \
+    -DclassName="com.drakium.demo.Demo001" \
+    -Dpath="/api/demo001" \
+    -Dextensions="resteasy-jsonb"
+
+
+mvn quarkus:dev
+
+mvn test
+
+mvn quarkus:dev
+
+curl http://localhost:8080/api/books
+curl http://localhost:8080/api/books/count
+curl http://localhost:8080/api/books/1
